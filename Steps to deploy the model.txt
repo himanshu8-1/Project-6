@@ -1,0 +1,14 @@
+                                                                            STEPS TO DEPLOY THE MODEL
+
+Step 1. - Create a folder and save  both the  file "app.py" and "best_model_lof.pkl"
+                  in same folder .
+
+Step 2. -  Open the command prompt and "pip install streamlit" install this code
+
+Step 3. -  After installing check the folder "your folder path"
+
+Step 4. - Then run "dir" this shows all the file in your folder if "app" and "best_model_lof.pkl"
+                  is showing then simple executed the next code
+
+Step 5. -  "python -m streamlit run app.py" by running this code you redirected to the browser and your model 
+                   is showing over there.
